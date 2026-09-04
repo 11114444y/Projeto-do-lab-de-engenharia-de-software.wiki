@@ -13,4 +13,6 @@ Descrever os casos de uso de forma resumida;
 Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados.
 
+![Diagrama de casos de uso](https://ibb.co/1Js6nkZw)
+
 **Protótipo de baixa fidelidade (Wireframe)**
