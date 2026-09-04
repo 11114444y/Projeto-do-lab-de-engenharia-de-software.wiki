@@ -54,7 +54,9 @@ UC11: o trabalhador pode acessar a área de ajuda, onde terá acesso a benefíci
 UC12: o trabalho pode gerenciar seus processos seletivos, onde pode desistir ou acompanhar suas candidaturas. 
 
 **Descrever 1 caso de uso crítico/mais importante do sistema de forma completa:**
+
 UC10:
+
 **Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados:**
 
 ![Diagrama de casos de uso](https://i.postimg.cc/nhHn0pzk/Captura-de-tela-2026-09-03-210343.png)
