@@ -2,7 +2,7 @@
 
  
 
-Persona 1 
+# Persona 1 
 
 Nome: Julia Lima 
 
@@ -26,7 +26,7 @@ Contextos em que utilizaria o site: Ela pesquisou muito sobre salários justos e
 
  
 
-Cenário 1 
+# Cenário 1 
 
 
 Julia que estava a dias pesquisando qual faixa salarial seria a adequada para seus futuros funcionários, acabou por se deparar com um site que tem como objetivo conscientizar sobre como o salário-mínimo é insuficiente para sobreviver hoje em dia, e para tal usa de um simulador para isso. Curiosa, ela vai atrás de acessar esse site, para poder entender como utilizar ele. Logo de início, se deparou com um site onde tinha diversas informações sobre como os dados usados no simulador foram tirados de agencias oficiais do governo e o simulador permitia alterações no valor do salário e a cidade onde a simulação acontece. 
@@ -35,7 +35,7 @@ Com isso em mente, Julia resolve se aventurar no simulador. Logo de início, ela
 
  
 
-Persona2 
+# Persona 2 
 
 Nome: Gustavo Santos 
 
@@ -59,8 +59,37 @@ Contextos em que utilizaria o site: Após uma pesquisa
 
  
 
-Cenário 2 
+# Cenário 2 
 
 
 
 Gustavo queria elaborar uma proposta de salário mínimo, mas não tinha argumentos convincentes para persuadir seus colegas, o que lhe causava muita ansiedade. Enquanto pesquisava dados sobre o custo de vida, Gustavo descobriu uma ferramenta de simulação. Ele visitou o site, verificou as fontes de dados e constatou que o simulador utilizava dados de órgãos governamentais oficiais, o que lhe deu confiança. Ele decidiu realizar uma simulação, definindo-a com o salário mínimo vigente. A simulação mostrou uma conta bancária com saldo negativo no final do mês, com o sistema exibindo a mensagem: “Você não poderá pagar sua conta de luz no final do mês; sua energia será cortada.” Gustavo salvou uma print de tela do resultado. Ele continuou a simulação, desta vez definindo o que considerava seu salário ideal e registrando todas as despesas necessárias. Agora, a simulação mostrou um saldo positivo; o personagem simulado poderia até ir ao cinema e fazer compras. Gustavo obteve com sucesso dois conjuntos de dados de simulação confiáveis, com fontes de dados oficiais, para comprovar a eficácia de sua proposta. 
+
+
+# Persona 3
+
+Nome: Rafael Santos
+
+Idade: 27 anos
+
+Profissão: Auxiliar de serviços gerais
+
+Breve descrição de sua rotina: Rafael trabalha como auxiliar de serviços gerais e recebe uma renda próxima ao salário-mínimo. Mora com sua esposa e precisa administrar cuidadosamente o dinheiro recebido durante o mês para pagar aluguel, alimentação, transporte e outras despesas básicas.
+
+Salário: R$ 1.650
+
+Dispositivos que utiliza: Smartphone 
+
+
+Necessidades: Encontrar vagas de emprego próximas de sua residência assim como programas sociais e benefícios disponíveis.
+
+Objetivos: Reduzir gastos com deslocamento, descobrir benefícios sociais que possam ajudá-lo e melhorar a situação financeira de sua família.
+
+Dificuldades ou frustrações: Precisa procurar vagas em várias plataformas diferentes, muitas vagas não informam claramente a remuneração e localização, não sabe quais programas sociais estão disponíveis para sua situação.
+
+Contexto em que utilizaria o site: Rafael está procurando uma nova oportunidade de trabalho pelo celular quando encontra a plataforma. Ele percebe que pode consultar vagas utilizando sua localização e também encontrar informações sobre programas sociais e benefícios.
+
+# Cenário 3
+Rafael está procurando um novo emprego porque seu salário atual não é suficiente para cobrir confortavelmente as despesas de sua família. Utilizando seu smartphone, ele acessa a plataforma e realiza seu cadastro. Após informar sua localização, o sistema apresenta oportunidades de emprego disponíveis em sua região. Rafael utiliza os filtros disponíveis para encontrar vagas compatíveis com seu perfil. Ele seleciona uma das oportunidades e verifica informações como função, descrição, localização e remuneração oferecida. Ao analisar as opções disponíveis, percebe que uma vaga oferece uma remuneração maior que seu emprego atual e está localizada próxima de sua residência. Rafael decide se candidatar à oportunidade.
+
+Depois disso, ele acessa a área de programas sociais e benefícios. O sistema apresenta opções disponíveis de acordo com sua localização, permitindo que Rafael conheça benefícios e serviços que anteriormente não sabia que existiam. Ele também opta por receber notificações sobre novas oportunidades de emprego e informações relacionadas aos benefícios disponíveis.
