@@ -1,1 +1,5 @@
-Preencher depois!!
+Guilherme Barbosa, Pedro Pereira, Vasco Abelha, Rui Mendes, and Paulo Cortez. 2025. **A Dijkstra Seeded Evolutionary Multiobjective Optimization System for a Sustainable User Multimodal Transport Routing.** In Proceedings of the Genetic and Evolutionary Computation Conference (GECCO '25). Association for Computing Machinery, New York, NY, USA, 1319–1327. https://doi-org.ez347.periodicos.capes.gov.br/10.1145/3712256.3726363 
+
+Aswati Panicker, Patrycja Zdziarska, Maria K Wolters, and Chia-Fang Chung. 2026. **Resilient Ways of Eating on a Budget: Personal Informatics Use Among People With Low SES**. In Proceedings of the 2026 ACM Interactive Health Conference (IH '26). Association for Computing Machinery, New York, NY, USA, Article 53, 1–8. https://doi-org.ez347.periodicos.capes.gov.br/10.1145/3786579.3804974 
+
+Ao Wang, Zhiwen Chen, Shen Wang, Qiang Xia, Yi Zhou, and Jian Li. 2026. **CityWeave: Weaving User Needs and World Constraints for Personalized and Reliable Mobility Planning**. In Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2 (KDD '26). Association for Computing Machinery, New York, NY, USA, 12173–12182. https://doi-org.ez347.periodicos.capes.gov.br/10.1145/3770855.3818979 
